@@ -1,6 +1,6 @@
 # Scoped AI Template Editor
 
-> 🌐 **Live Web Application Demo**: [https://scoped-ai-template-editor-green.vercel.app](https://scoped-ai-template-editor-green.vercel.app)
+> 🌐 **Live Web Application Demo**: [https://scoped-ai-template-editor.vercel.app](https://scoped-ai-template-editor.vercel.app)
 
 A production-quality browser-based website builder prototype designed for non-technical small-business owners. Built on the core product principle: **"Nothing changes until the user explicitly approves it, and every change can be independently recovered."**
 
