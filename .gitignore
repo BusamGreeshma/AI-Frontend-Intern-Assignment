@@ -1,0 +1,19 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Production build
+dist
+build
+
+# Vercel
+.vercel
+
+# Testing & Logs
+coverage
+*.log
+
+# Environment & Local files
+.env
+.env.local
+.DS_Store
